@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+  <!-- ===== SEO META TAGOVI ===== -->
+  <title>IRON GYM Novi Sad | Teretana, Personalni Trening, Transformacije Tela</title>
+  <meta name="description" content="IRON GYM - vrhunska teretana u Novom Sadu. Personalni trening, grupni treninzi, programi ishrane i dokazane transformacije. Pozovi odmah i zakaži besplatan probni trening!">
+  <meta name="keywords" content="teretana, fitness, personalni trening, mršavljenje, izgradnja mišića, Novi Sad, IRON GYM">
+  <meta name="author" content="IRON GYM">
+  <meta property="og:title" content="IRON GYM | Postani najjača verzija sebe">
+  <meta property="og:description" content="Rezultati koji se vide. Trening koji menja sve.">
+  <meta property="og:type" content="website">
+ 
+  <!-- ===== FAVICON ===== -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23E0FF4F%22>🏋</text></svg>">
+ 
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+  <!-- ===== ICONS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+ 
+  <!-- ===== STILOVI ===== -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+  <!-- =========================================================
+       HEADER / STICKY NAVBAR
+  ========================================================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">IRON<span>GYM</span></a>
+ 
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">O nama</a></li>
+          <li><a href="#services" class="nav__link">Usluge</a></li>
+          <li><a href="#transform" class="nav__link">Transformacije</a></li>
+          <li><a href="#gallery" class="nav__link">Galerija</a></li>
+          <li><a href="#contact" class="nav__link">Kontakt</a></li>
+        </ul>
+        <a href="tel:+381211234567" class="btn btn--small nav__cta">
+          <i class="fa-solid fa-phone"></i> Pozovi
+        </a>
+      </nav>
+ 
+      <button class="hamburger" id="hamburger" aria-label="Otvori meni">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+ 
+  <!-- =========================================================
+       HERO SEKCIJA
+  ========================================================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg" id="heroBg"
+      style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop');">
+    </div>
+    <div class="hero__overlay"></div>
+ 
+    <div class="container hero__content">
+ 
+      <!-- Eyebrow — fade in -->
+      <span class="hero__eyebrow reveal-hero" style="--hd:0.1s">NOVI SAD · OD 2014. GODINE</span>
+ 
+      <!-- Naslov — word-by-word slide up animacija -->
+      <h1 class="hero__title">
+        <span class="hero__line">
+          <span class="hero__word" style="--hd:0.25s"><span class="hero__word-inner">Postani</span></span>
+          <span class="hero__word hero__word--accent" style="--hd:0.42s"><span class="hero__word-inner">najjača</span></span>
+        </span>
+        <span class="hero__line">
+          <span class="hero__word" style="--hd:0.59s"><span class="hero__word-inner">verzija</span></span>
+          <span class="hero__word" style="--hd:0.74s"><span class="hero__word-inner">sebe</span></span>
+        </span>
+      </h1>
+ 
+      <!-- Podnaslov — char-by-char reveal linija ispod -->
+      <p class="hero__subtitle reveal-hero" style="--hd:0.9s">
+        Rezultati koji se vide. Trening koji menja sve.
+      </p>
+      <div class="hero__underline reveal-hero" style="--hd:1.05s"></div>
+ 
+      <!-- CTA dugmad -->
+      <div class="hero__actions reveal-hero" style="--hd:1.1s">
+        <a href="tel:+381211234567" class="btn btn--primary btn--glow">
+          <i class="fa-solid fa-phone"></i> Pozovi odmah
+        </a>
+        <a href="#services" class="btn btn--ghost">Pogledaj usluge</a>
+      </div>
+ 
+      <!-- Statistike sa counting animacijom -->
+      <div class="hero__stats reveal-hero" style="--hd:1.25s">
+        <div class="stat">
+          <span class="stat__num" data-count="850" data-suffix="+">0</span>
+          <span class="stat__label">Zadovoljnih članova</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="11" data-suffix="+">0</span>
+          <span class="stat__label">Godina iskustva</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="6" data-suffix="+">0</span>
+          <span class="stat__label">Sertifikovanih trenera</span>
+        </div>
+      </div>
+ 
+    </div>
+ 
+    <a href="#about" class="scroll-down" aria-label="Skroluj dole">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+ 
+  <!-- =========================================================
+       O NAMA
+  ========================================================== -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text reveal-on-scroll">
+        <span class="eyebrow">O NAMA</span>
+        <h2 class="section-title">Nismo obična teretana.<br>Mi gradimo <span class="text-accent">disciplinu.</span></h2>
+        <p>IRON GYM postoji da bi ljudima iz Novog Sada pomogao da preuzmu kontrolu nad svojim telom i životom. Bez praznih obećanja — samo pravi treninzi, individualan pristup i treneri koji prate svaki vaš napredak, korak po korak.</p>
+        <p>Bilo da je cilj mršavljenje, izgradnja mišića ili samo da se osećate jače u sopstvenoj koži — ovde imate plan, podršku i opremu da to ostvarite.</p>
+      </div>
+ 
+      <div class="about__pillars">
+        <div class="pillar reveal-on-scroll">
+          <div class="pillar__icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Snaga</h3>
+          <p>Profesionalna oprema i programi koji grade realnu, funkcionalnu snagu.</p>
+        </div>
+        <div class="pillar reveal-on-scroll">
+          <div class="pillar__icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Disciplina</h3>
+          <p>Struktura i konstantnost — temelj svakog uspeha koji traje.</p>
+        </div>
+        <div class="pillar reveal-on-scroll">
+          <div class="pillar__icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Rezultati</h3>
+          <p>Merljiv napredak svake nedelje, ne nagađanje i prazne priče.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       USLUGE
+  ========================================================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <span class="eyebrow">ŠTA NUDIMO</span>
+        <h2 class="section-title">Programi koji daju <span class="text-accent">rezultate</span></h2>
+        <p class="section-desc">Odaberi program koji odgovara tvom cilju — naš tim je tu da te vodi od prvog do poslednjeg trenažnog dana.</p>
+      </div>
+ 
+      <div class="services__grid">
+        <div class="card reveal-on-scroll">
+          <div class="card__icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Personalni trening</h3>
+          <p>Individualni program prilagođen tvom telu, cilju i tempu — 1 na 1 sa sertifikovanim trenerom.</p>
+          <a href="tel:+381211234567" class="card__link">Zakaži termin <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card reveal-on-scroll">
+          <div class="card__icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3>Grupni treninzi</h3>
+          <p>HIIT, funkcionalni trening i kondiciono jačanje u motivišućoj grupnoj atmosferi.</p>
+          <a href="tel:+381211234567" class="card__link">Zakaži termin <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card reveal-on-scroll">
+          <div class="card__icon"><i class="fa-solid fa-apple-whole"></i></div>
+          <h3>Program ishrane</h3>
+          <p>Plan ishrane kreiran prema tvojim ciljevima — mršavljenje, masa ili održavanje forme.</p>
+          <a href="tel:+381211234567" class="card__link">Zakaži termin <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="card reveal-on-scroll">
+          <div class="card__icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3>Kardio program</h3>
+          <p>Strukturiran kardio trening za izdržljivost, sagorevanje masti i zdravlje srca.</p>
+          <a href="tel:+381211234567" class="card__link">Zakaži termin <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       TRANSFORMACIJE
+  ========================================================== -->
+  <section class="transform" id="transform">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <span class="eyebrow">DOKAZ, NE OBEĆANJA</span>
+        <h2 class="section-title">Stvarne <span class="text-accent">transformacije</span></h2>
+        <p class="section-desc">Ovo nisu stock fotografije. Ovo su naši članovi i njihov rad u poslednjih 90 dana.</p>
+      </div>
+ 
+      <div class="transform__grid">
+ 
+        <!-- Marko — muškarac, mršavljenje -->
+        <div class="transform-card reveal-on-scroll">
+          <div class="transform-card__images">
+            <div class="t-img-wrap">
+              <span class="t-label t-label--before">PRE</span>
+              <img
+                src="images/marko-before.jpg"
+                alt="Marko pre transformacije — 98kg">
+            </div>
+            <div class="t-img-wrap">
+              <span class="t-label t-label--after">POSLE</span>
+              <img
+                src="images/marko-after.jpg"
+                alt="Marko posle transformacije — 81kg">
+            </div>
+          </div>
+          <div class="transform-card__info">
+            <div class="t-result">-17 kg</div>
+            <h3>Marko, 34</h3>
+            <p>5 meseci · Personalni trening + program ishrane</p>
+          </div>
+        </div>
+ 
+        <!-- Ana — žena, gubitak masti + toniranje -->
+        <div class="transform-card reveal-on-scroll">
+          <div class="transform-card__images">
+            <div class="t-img-wrap">
+              <span class="t-label t-label--before">PRE</span>
+              <img
+                src="images/ana-before.jpg"
+                alt="Ana pre transformacije">
+            </div>
+            <div class="t-img-wrap">
+              <span class="t-label t-label--after">POSLE</span>
+              <img
+                src="images/ana-after.jpg"
+                alt="Ana posle transformacije">
+            </div>
+          </div>
+          <div class="transform-card__info">
+            <div class="t-result">-12 kg</div>
+            <h3>Ana, 28</h3>
+            <p>4 meseca · Grupni treninzi + kardio program</p>
+          </div>
+        </div>
+ 
+        <!-- Nikola — muškarac, izgradnja mišićne mase -->
+        <div class="transform-card reveal-on-scroll">
+          <div class="transform-card__images">
+            <div class="t-img-wrap">
+              <span class="t-label t-label--before">PRE</span>
+              <img
+                src="images/nikola-before.jpg"
+                alt="Nikola pre transformacije — 80kg">
+            </div>
+            <div class="t-img-wrap">
+              <span class="t-label t-label--after">POSLE</span>
+              <img
+                src="images/nikola-after.jpg"
+                alt="Nikola posle transformacije — 89kg mišićna masa">
+            </div>
+          </div>
+          <div class="transform-card__info">
+            <div class="t-result">+9 kg</div>
+            <h3>Nikola, 41</h3>
+            <p>6 meseci · Personalni trening · čista mišićna masa</p>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       GALERIJA
+  ========================================================== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <span class="eyebrow">ATMOSFERA</span>
+        <h2 class="section-title">Pogledaj kako <span class="text-accent">treniramo</span></h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=600&auto=format&fit=crop" alt="Trening sa tegovima u IRON GYM"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop" alt="Klijent na treningu snage"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&auto=format&fit=crop" alt="Grupni trening u teretani"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop" alt="Žena trenira sa bučicama"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Bodybuilder na treningu"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1581009137042-c552e485697a?q=80&w=600&auto=format&fit=crop" alt="Sala IRON GYM teretane"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=600&auto=format&fit=crop" alt="Trener i klijent na treningu"></div>
+        <div class="gallery__item reveal-on-scroll"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop" alt="Kardio zona u teretani"></div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       RECENZIJE
+  ========================================================== -->
+  <section class="reviews">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <span class="eyebrow">ŠTA KAŽU ČLANOVI</span>
+        <h2 class="section-title">Reč naših <span class="text-accent">članova</span></h2>
+      </div>
+      <div class="reviews__grid">
+        <div class="review-card reveal-on-scroll">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Za 4 meseca sam skinuo 14kg i konačno se osećam dobro u svom telu. Treneri prate svaki detalj, ništa nije prepušteno slučaju."</p>
+          <div class="review-card__author">
+            <strong>Stefan M.</strong>
+            <span>Član od 2023.</span>
+          </div>
+        </div>
+        <div class="review-card reveal-on-scroll">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Najbolja teretana u Novom Sadu, bez konkurencije. Atmosfera, oprema i treneri su na potpuno drugom nivou."</p>
+          <div class="review-card__author">
+            <strong>Jovana R.</strong>
+            <span>Član od 2022.</span>
+          </div>
+        </div>
+        <div class="review-card reveal-on-scroll">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Program ishrane u kombinaciji sa treningom mi je promenio život. Prvi put imam realan plan koji funkcioniše."</p>
+          <div class="review-card__author">
+            <strong>Dušan P.</strong>
+            <span>Član od 2024.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       CTA SEKCIJA
+  ========================================================== -->
+  <section class="cta">
+    <div class="container cta__inner reveal-on-scroll">
+      <h2 class="cta__title">Kreni danas — promeni svoje telo.</h2>
+      <p class="cta__subtitle">Prvi probni trening je besplatan. Bez obaveza, bez izgovora.</p>
+      <a href="tel:+381211234567" class="btn btn--primary btn--glow btn--large">
+        <i class="fa-solid fa-phone"></i> Pozovi odmah
+      </a>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       KONTAKT
+  ========================================================== -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info reveal-on-scroll">
+        <span class="eyebrow">KONTAKT</span>
+        <h2 class="section-title">Dođi i <span class="text-accent">probaj sam</span></h2>
+        <ul class="contact__list">
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+381211234567">+381 21 123 4567</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Bulevar Oslobođenja 45, Novi Sad</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <span>Pon – Pet: 06:00 – 23:00 · Vikend: 08:00 – 21:00</span>
+          </li>
+          <li>
+            <i class="fa-brands fa-instagram"></i>
+            <a href="https://instagram.com" target="_blank" rel="noopener">@irongym.ns</a>
+          </li>
+        </ul>
+        <a href="tel:+381211234567" class="btn btn--primary btn--glow">
+          <i class="fa-solid fa-phone"></i> Pozovi odmah
+        </a>
+      </div>
+      <div class="contact__map reveal-on-scroll">
+        <iframe
+          src="https://www.google.com/maps?q=Novi%20Sad%20Bulevar%20Oslobodjenja%2045&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="IRON GYM lokacija na mapi">
+        </iframe>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo">IRON<span>GYM</span></a>
+      <div class="footer__copy">
+        <p>&copy; 2026 IRON GYM. Sva prava zadržana.</p>
+        <p class="footer__disclaimer">Ovo je demo prezentacija web sajta za potrebe prodaje dizajna.</p>
+      </div>
+      <div class="footer__social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- ===== STICKY MOBILNO CALL DUGME ===== -->
+  <a href="tel:+381211234567" class="sticky-call">
+    <i class="fa-solid fa-phone"></i> Pozovi odmah
+  </a>
+ 
+  <script src="js/script.js"></script>
+</body>
+</html>
